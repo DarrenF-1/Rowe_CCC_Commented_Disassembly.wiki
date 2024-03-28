@@ -5,7 +5,7 @@ Not sure how to use a wiki.  Just going to post random thoughts/ideas and to-do 
 - consider moving to "6502bench" / "SourceGen" disassembler for commenting
 
 - organize additional information (e.g. identified variables, detailed map of RAM, etc.) into files and upload to repo
-  - variables idenfitifed
+  - variables identified
   - detailed map of RAM usage
   - LED segment mappings and character set details
   - PIA port descriptions by line
